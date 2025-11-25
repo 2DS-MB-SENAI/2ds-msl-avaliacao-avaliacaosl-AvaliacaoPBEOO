@@ -43,89 +43,89 @@ Seguindo o diagrama a seguir, você deve montar todos os models necessários par
 ### Para clientes:
  **Descrição**: Cadastro de clientes do restaurante.
  - GET /clientes/ → Listar todos os clientes
- - GET /clientes/<id>/ → Detalhes de um cliente específico
+ - GET /clientes/`<id>`/ → Detalhes de um cliente específico
  - POST /clientes/ → Criar um cliente
- - PUT /clientes/<id>/ → Atualizar informações de um cliente
- - DELETE /clientes/<id>/ → Remover um cliente
+ - PUT /clientes/`<id>`/ → Atualizar informações de um cliente
+ - DELETE /clientes/`<id>`/ → Remover um cliente
 
 ### Para funcionários
  **Descrição**: Cadastro de funcionários do restaurante (garçons, cozinheiros, caixas).
  - GET /funcionarios/ → Listar funcionários
- - GET /funcionarios/<id>/ → Detalhes
+ - GET /funcionarios/`<id>`/ → Detalhes
  - POST /funcionarios/ → Criar funcionário
- - PUT /funcionarios/<id>/ → Atualizar funcionário
- - DELETE /funcionarios/<id>/ → Remover funcionário
+ - PUT /funcionarios/`<id>`/ → Atualizar funcionário
+ - DELETE /funcionarios/`<id>`/ → Remover funcionário
 
 ### Para Categorias de Produtos
  **Descrição**: Classificação dos produtos (bebidas, lanches, sobremesas).
  - GET /categorias/
- - GET /categorias/<id>/
+ - GET /categorias/`<id>`/
  - POST /categorias/
- - PUT /categorias/<id>/
- - DELETE /categorias/<id>/
+ - PUT /categorias/`<id>`/
+ - DELETE /categorias/`<id>`/
 
 ### Para Produtos
  **Descrição**: Produtos vendidos no restaurante.
  - GET /produtos/ → Listar produtos
- - GET /produtos/<id>/ → Detalhes do produto
+ - GET /produtos/`<id>`/ → Detalhes do produto
  - POST /produtos/ → Criar produto
- - PUT /produtos/<id>/ → Atualizar produto
- - DELETE /produtos/<id>/ → Remover produto
+ - PUT /produtos/`<id>`/ → Atualizar produto
+ - DELETE /produtos/`<id>`/ → Remover produto
 
 ### Para Ingredientes
  **Descrição**: Ingredientes que compõem os produtos (controle de estoque).
  - GET /ingredientes/
- - GET /ingredientes/<id>/
+ - GET /ingredientes/`<id>`/
  - POST /ingredientes/
- - PUT /ingredientes/<id>/
- - DELETE /ingredientes/<id>/
+ - PUT /ingredientes/`<id>`/
+ - DELETE /ingredientes/`<id>`/
 
 ### Para Mesas
  **Descrição**: Gerenciamento das mesas do restaurante.
  - GET /ingredientes/
- - GET /ingredientes/<id>/
+ - GET /ingredientes/`<id>`/
  - POST /ingredientes/
- - PUT /ingredientes/<id>/
- - DELETE /ingredientes/<id>/
+ - PUT /ingredientes/`<id>`/
+ - DELETE /ingredientes/`<id>`/
 
 ### Para Pedidos
  **Descrição**: Registro de pedidos realizados pelos clientes.
  - GET /pedidos/ → Listar pedidos
- - GET /pedidos/<id>/ → Detalhes do pedido
+ - GET /pedidos/`<id>`/ → Detalhes do pedido
  - POST /pedidos/ → Criar pedido
- - PUT /pedidos/<id>/ → Atualizar pedido (status, itens)
- - DELETE /pedidos/<id>/ → Cancelar pedido
+ - PUT /pedidos/`<id>`/ → Atualizar pedido (status, itens)
+ - DELETE /pedidos/`<id>`/ → Cancelar pedido
 
 ### Para Itens de Pedido
  **Descrição**: Produtos incluídos em cada pedido.
  - GET /itenspedido/ → Listar itens
  - POST /itenspedido/ → Adicionar item a um pedido
- - PUT /itenspedido/<id>/ → Atualizar quantidade
- - DELETE /itenspedido/<id>/ → Remover item do pedido
+ - PUT /itenspedido/`<id>`/ → Atualizar quantidade
+ - DELETE /itenspedido/`<id>`/ → Remover item do pedido
 
 ### Para Pagamentos
  **Descrição**: Registro de pagamentos de pedidos.
  - GET /pagamentos/
- - GET /pagamentos/<id>/
+ - GET /pagamentos/`<id>`/
  - POST /pagamentos/ → Registrar pagamento
- - PUT /pagamentos/<id>/ → Atualizar informações
- - DELETE /pagamentos/<id>/
+ - PUT /pagamentos/`<id>`/ → Atualizar informações
+ - DELETE /pagamentos/`<id>`/
 
 ### Para Fornecedores
  **Descrição**: Fornecedores de ingredientes e produtos.
  - GET /pagamentos/
- - GET /pagamentos/<id>/
+ - GET /pagamentos/`<id>`/
  - POST /pagamentos/ → Registrar pagamento
- - PUT /pagamentos/<id>/ → Atualizar informações
- - DELETE /pagamentos/<id>/
+ - PUT /pagamentos/`<id>`/ → Atualizar informações
+ - DELETE /pagamentos/`<id>`/
 
 ### Para Compras
  **Descrição**: Registro de compras realizadas com fornecedores, atualizando estoque.
  - GET /compras/ → Listar compras
- - GET /compras/<id>/ → Detalhes da compra
+ - GET /compras/`<id>`/ → Detalhes da compra
  - POST /compras/ → Registrar compra
- - PUT /compras/<id>/ → Atualizar compra
- - DELETE /compras/<id>/ → Remover compra
+ - PUT /compras/`<id>`/ → Atualizar compra
+ - DELETE /compras/`<id>`/ → Remover compra
 
 **Dica: Reparem que tem metodos com o mesmo endpoint, por exemplo GET /itenspedido/ e POST /itenspedido/ , nesses casos usar o @api_view(['GET', 'POST'])**
 
